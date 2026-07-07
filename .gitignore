@@ -1,0 +1,20 @@
+# Environment variables
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual Environment
+venv/
+.venv/
+
+# Chroma / Vector Database
+doc_vectorstore/
+
+# VS Code
+.vscode/
+
+# OS Files
+.DS_Store
+Thumbs.db
