@@ -108,11 +108,11 @@ streamlit run app.py
 
 ### Home Page
 
-(Add screenshot here)
+assets\pdf rag app photo.jpg
 
 ### Upload Document
 
-(Add screenshot here)
+assets\_- visual selection.png
 
 ### Generated Answer
 
